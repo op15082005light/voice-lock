@@ -1,6 +1,7 @@
-# Private voiceprint, encrypted credentials, and logs (NEVER commit!)
+# Private voiceprint, encrypted credentials, PIN, and logs (NEVER commit!)
 voice_service/voiceprint.npy
 voice_service/creds.dpapi
+voice_service/pin.json
 voice_service/*.log
 *.zip
 
