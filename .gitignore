@@ -1,0 +1,23 @@
+# Private voiceprint, encrypted credentials, and logs (NEVER commit!)
+voice_service/voiceprint.npy
+voice_service/creds.dpapi
+voice_service/*.log
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Visual Studio / C++ build outputs
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.ipch
+*.pdb
+*.obj
+*.tlog
